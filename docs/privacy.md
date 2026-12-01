@@ -5,7 +5,7 @@ description: How mixidaw.com and the MIXI app handle data — privacy by design,
 
 # Privacy &amp; Legal Notice
 
-**Last updated:** 20 July 2026
+**Last updated:** 1 December 2026
 
 ## Data controller / Titolare
 
@@ -14,6 +14,8 @@ description: How mixidaw.com and the MIXI app handle data — privacy by design,
 ## This website (mixidaw.com)
 
 This documentation site is **static** and **privacy-first**: it sets **no cookies**, runs **no analytics** and embeds **no third-party trackers**. It is served by **GitHub, Inc.** (USA, GitHub Pages) behind **Cloudflare, Inc.** (USA, CDN/HTTPS); serving the page transfers technical data such as your IP to those providers transiently, on the legal basis of legitimate interest (Art. 6(1)(f) GDPR), covered by their DPAs and the EU–US Data Privacy Framework / SCCs. No cookie-consent banner is required.
+
+**Purpose of processing:** to deliver the pages you request and to protect the site against abuse. We keep no copy of that data ourselves.
 
 You have the rights in Arts. 15–22 GDPR (access, rectification, erasure, restriction, objection, portability) — contact the address above. No profiling, no automated decision-making.
 
