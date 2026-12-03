@@ -54,6 +54,11 @@ DECKS_MOBILE_UI.md
 TOPBAR.md
 BEATMATCHING.md
 
+# The published VitePress guide is tracked. On a case-insensitive filesystem
+# the root dev-doc names above (ARCHITECTURE.md, GROOVEBOX.md, MIXER.md) also
+# match docs/guide/architecture.md, groovebox.md and mixer.md; re-include them.
+!docs/guide/*.md
+
 # Rust/Wasm build artifacts
 mixi-core/target/
 mixi-core/pkg/
