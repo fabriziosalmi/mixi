@@ -1,0 +1,9 @@
+{
+  "gate_options": {
+    "large_file_tracked": {
+      "exclude_paths": [
+        "assets/v0.1.0.mp3"
+      ]
+    }
+  }
+}
