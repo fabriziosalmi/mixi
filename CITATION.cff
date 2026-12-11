@@ -9,6 +9,7 @@ authors:
     alias: "fabriziosalmi"
 repository-code: "https://github.com/fabriziosalmi/mixi"
 url: "https://github.com/fabriziosalmi/mixi"
+license: "PolyForm-Noncommercial-1.0.0"
 version: "0.5.25"
 date-released: "2026-11-28"
 keywords:
