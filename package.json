@@ -18,6 +18,7 @@
     "docs:build": "vitepress build docs",
     "docs:preview": "vitepress preview docs",
     "lint": "eslint . --max-warnings 200",
+    "version": "node scripts/sync-citation.mjs && git add CITATION.cff",
     "test": "vitest run",
     "bench": "vitest run tests/unit/bpmBench.test.ts tests/unit/syncBench.test.ts --reporter=verbose",
     "test:watch": "vitest",
